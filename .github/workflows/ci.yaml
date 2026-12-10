@@ -24,14 +24,14 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
 
       # Installs the pnpm and Node.js versions pinned in package.json's devEngines,
       # then runs a frozen install from pnpm-lock.yaml.
       - name: Set up pnpm and install dependencies
-        uses: pnpm/setup@fa36a5ef7dcdefc3a7cb25655c122e00cf6e636e # v3.1.2
+        uses: pnpm/setup@v3.1.2
         with:
           cache: true
           require-lockfile: true
