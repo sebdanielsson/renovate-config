@@ -8,6 +8,7 @@
   "rangeStrategy": "bump",
   "semanticCommits": "enabled",
   "minimumReleaseAge": "1 day",
+  "osvVulnerabilityAlerts": true,
   "lockFileMaintenance": {
     "enabled": true,
     "automerge": true
