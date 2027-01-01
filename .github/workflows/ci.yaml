@@ -31,7 +31,7 @@ jobs:
       # Installs the pnpm and Node.js versions pinned in package.json's devEngines,
       # then runs a frozen install from pnpm-lock.yaml.
       - name: Set up pnpm and install dependencies
-        uses: pnpm/setup@v3.1.2
+        uses: pnpm/setup@v3.2.0
         with:
           cache: true
           require-lockfile: true
